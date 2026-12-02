@@ -62,6 +62,8 @@ I work across the whole stack: Next.js and React frontends, Django and Flask API
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLM_Agents-412991?style=flat" />
+  <img src="https://img.shields.io/badge/OCR-5C2D91?style=flat" />
 </p>
 
 **DevOps, Infra & Observability**
@@ -72,6 +74,7 @@ I work across the whole stack: Next.js and React frontends, Django and Flask API
   <img src="https://img.shields.io/badge/HAProxy-106DA9?style=flat" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Heroku-430098?style=flat&logo=heroku&logoColor=white" />
   <img src="https://img.shields.io/badge/Hetzner-D50C2D?style=flat&logo=hetzner&logoColor=white" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white" />
   <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white" />
@@ -101,25 +104,24 @@ I work across the whole stack: Next.js and React frontends, Django and Flask API
 
 ### 📧 ScrubiMail | Email Verification SaaS
 Live product under Tradehut Technologies: an email verification API with real-time and bulk checks on a freemium model.
-- Django + Django REST Framework API, Celery workers and Redis for bulk verification jobs
-- SMTP-level mailbox checks from a dedicated Hetzner server
-- KumoMTA for outbound mail, Mailpit for local mail testing
+- Verifies single addresses instantly and processes large lists asynchronously
+- Developer-friendly REST API with usage-based plans
+- Built for high deliverability and low false positives
 
 ### 🛒 TradeHut | E-Commerce Marketplace ([thetradehut.com](https://thetradehut.com))
-- Next.js App Router, Tailwind CSS and Redux
-- Mega-menu navigation, faceted product filters and image-based product search
-- 15-category catalogue driven by a single shared category config
+- Modern, fast storefront with rich navigation and faceted product filters
+- Image-based product search
+- Multi-category catalogue built to scale
 
-### 🏢 Enterprise Group | Group Business Portal
-- React + TypeScript frontend, Flask backend with secure JWT auth and session management
-- Docker Compose with separate staging and production stacks
-- NGINX and HAProxy at the edge, horizontally scaled gunicorn backend, Redis on an internal network
-- Shipped through CI/CD pipelines
+### 🏢 Group Business Portal | Insurance
+- Secure, role-based portal for corporate clients to manage group insurance business
+- Separate staging and production environments, shipped through CI/CD
+- Built for reliability and horizontal scale
 
 ### 📱 Production USSD Service | Ghana
-- Django USSD gateway integrating Africa's Talking, Hubtel and Wigal
-- HMAC signature verification, circuit breaker and dead-letter queue
-- Prometheus metrics, Sentry error tracking and Locust load testing
+- USSD gateway serving real users across multiple telco aggregators
+- Hardened for failure: request verification, graceful degradation and retry handling
+- Instrumented with metrics, error tracking and load testing
 
 ### 🗣️ Local-Language Voice RAG *(in progress, team project)*
 - Self-improving RAG system that speaks Ghanaian local languages, for people who don't speak English
@@ -137,6 +139,9 @@ Live product under Tradehut Technologies: an email verification API with real-ti
 | **MyBasi** | Offline-first client management system for African businesses |
 | **Forex LSTM Bot** | LSTM-based forex trading model built to run 24/7 on a VPS |
 | **Mira Drinks** | Custom Shopify storefront with advanced Liquid, mobile-first |
+| **Sprout Collab** | Remote team collaboration platform with real-time editing, video calls and task management |
+| **E-Commerce Suite** | AI-powered commerce platform with ML product recommendations |
+| **Image-to-Code Agent** *(planned)* | Multi-agent system that reads UI screenshots via OCR and generates working code |
 
 ---
 
@@ -147,6 +152,7 @@ Live product under Tradehut Technologies: an email verification API with real-ti
 - 🖥️ **Local LLM inference**: running models efficiently on CPU with Ollama and OpenVINO
 - ☁️ **DevOps & cloud**: deeper infrastructure, observability and scaling on AWS
 - 🕵🏽 **LLM-powered founder tools**: decision-support agents for startups
+- 📈 **Algorithmic trading**: ML-driven strategies and market fundamentals
 
 ---
 
@@ -157,8 +163,8 @@ Live product under Tradehut Technologies: an email verification API with real-ti
 | Next.js, React, Redux | Docker, Docker Compose | Prometheus, Grafana | Figma |
 | TypeScript, Python, Rust | NGINX, HAProxy | Sentry, Datadog | Photoshop |
 | Django, DRF, Flask, Node.js | GitHub Actions, CI/CD | New Relic | Adobe XD |
-| Celery, Redis | AWS, Hetzner, Cloudflare | Portainer, Cockpit | Visio |
-| Flutter | Proxmox, Linux, Git | | |
+| Celery, Redis | AWS, Heroku, Hetzner, Cloudflare | Portainer, Cockpit | Visio |
+| Flutter, PHP | Proxmox, Linux, Git | | |
 
 ---
 
@@ -183,7 +189,6 @@ Live product under Tradehut Technologies: an email verification API with real-ti
 
 ## 📫 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 [![GitHub](https://img.shields.io/badge/GitHub-black?style=flat-square&logo=github)](https://github.com/Ellis-Ayikwei)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ellisarmahayikwei@gmail.com)
 
